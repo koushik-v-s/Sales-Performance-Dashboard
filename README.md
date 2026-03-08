@@ -80,8 +80,7 @@ We formulated powerful SQL queries to answer burning business questions.
 ## 📬 Let's Connect!
 
 <div align="center">
-  <p>Engineered with 💡 and ☕ by <b>Mohan Kumar</b></p>
-  <a href="mailto:mohan122000kumar@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <p>Engineered with 💡 and ☕ by <b>Koushik V S</b></p>
   <a href="https://github.com/koushik-v-s"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
