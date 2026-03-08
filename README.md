@@ -20,7 +20,7 @@ Welcome to the **Superstore Sales Performance Analysis** repository! 🚀
 This project is dedicated to extracting deep, actionable insights from a fictional Superstore's sales data. By leveraging the power of **SQL** for robust data manipulation and **Power BI** for stunning visualizations, we uncover trends in customer behavior, dynamic profit margins, and regional performance. 
 
 <div align="center">
-  <img src="https://media.giphy.com/media/L0I1ysXEMk7qO6yLwO/giphy.gif" alt="Data Analysis GIF" width="400" style="border-radius:10px;"/>
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" />
 </div>
 
 ---
