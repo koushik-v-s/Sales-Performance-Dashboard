@@ -1,0 +1,5 @@
+--- STATISTICAL ANALYSIS: DISCOUNT ELASTICITY ---
+Average Profit (Discount >= 30%): $-97.18
+Average Profit (Discount < 30%):  $49.04
+Difference: $146.22 per order on average.
+Conclusion: High discounts destroy profitability significantly.
